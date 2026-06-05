@@ -62,7 +62,7 @@ export function createGuestState({ peer, onUpdate }) {
   function emit() { onUpdate?.(snapshot()); }
   function snapshot() {
     return {
-      phase: reveal ? 'reveal' : (pendingGuess != null ? 'guessing' : 'idle'),
+      phase: reveal ? 'reveal' : (currentPrompt ? (pendingGuess != null ? 'submitted' : 'guessing') : 'idle'),
       round,
       prompt: currentPrompt,
       pendingGuess,
