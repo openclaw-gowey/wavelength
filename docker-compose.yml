@@ -1,0 +1,11 @@
+services:
+  signaling:
+    build: ./signaling
+    ports:
+      - "8080:8080"
+  web:
+    build: ./web
+    ports:
+      - "5173:80"
+    depends_on:
+      - signaling
