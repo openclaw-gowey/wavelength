@@ -8,7 +8,7 @@ A 2-player browser game inspired by Wavelength. WebRTC P2P for gameplay, a tiny 
 docker compose up --build
 ```
 
-Open http://localhost:8080 — first tab creates a room, share the URL with a friend on a different browser/device, second tab joins.
+Open http://localhost:5180 — first tab creates a room, share the URL with a friend on a different browser/device, second tab joins.
 
 ## Dev
 

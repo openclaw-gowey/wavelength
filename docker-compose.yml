@@ -1,11 +1,14 @@
 services:
   signaling:
     build: ./signaling
-    ports:
-      - "8080:8080"
+    expose:
+      - "8090"
+    restart: unless-stopped
+
   web:
     build: ./web
     ports:
-      - "5173:80"
+      - "5180:80"
     depends_on:
       - signaling
+    restart: unless-stopped
