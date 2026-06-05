@@ -1,0 +1,8 @@
+:root { font-family: system-ui, sans-serif; }
+body { margin: 0; background: #0e1116; color: #e6e6e6; }
+.home, .room { max-width: 720px; margin: 4rem auto; padding: 0 1rem; }
+.home section, .room section { margin: 1rem 0; }
+.prompt { font-size: 1.5rem; }
+button { padding: 0.5rem 1rem; background: #2563eb; color: white; border: 0; border-radius: 6px; cursor: pointer; margin-right: 0.5rem; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+input { padding: 0.5rem; border-radius: 6px; border: 1px solid #333; background: #1a1f29; color: #e6e6e6; }
